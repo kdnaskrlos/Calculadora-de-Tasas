@@ -1,17 +1,13 @@
 {
   "pair": "USDT/VES",
   "source": "Binance P2P",
-  "rate": 1081.25,
+  "rate": 1081.69,
   "buy": 1083.0,
-  "sell": 1079.5,
-  "previous_rate": 1082.0,
-  "change_pct": -0.07,
-  "updated_at": "2026-12-22T04:01:04Z",
+  "sell": 1080.38,
+  "previous_rate": 1081.25,
+  "change_pct": 0.04,
+  "updated_at": "2026-12-22T04:41:02Z",
   "history": [
-    {
-      "t": "2026-12-20T20:51:02Z",
-      "rate": 1100.28
-    },
     {
       "t": "2026-12-20T21:31:03Z",
       "rate": 1099.72
@@ -199,15 +195,19 @@
     {
       "t": "2026-12-22T04:01:04Z",
       "rate": 1081.25
+    },
+    {
+      "t": "2026-12-22T04:41:02Z",
+      "rate": 1081.69
     }
   ],
   "bcv": {
     "pair": "USD/VES",
     "source": "BCV (oficial)",
-    "rate": 947.4028,
-    "previous_rate": 940.7704,
-    "change_pct": 0.7,
-    "updated_at": "2026-12-21T04:00:00Z",
-    "checked_at": "2026-12-22T04:01:04Z"
+    "rate": 948.4638,
+    "previous_rate": 947.4028,
+    "change_pct": 0.11,
+    "updated_at": "2026-12-22T04:00:00Z",
+    "checked_at": "2026-12-22T04:41:02Z"
   }
 }
